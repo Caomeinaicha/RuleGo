@@ -1,0 +1,24 @@
+# Microsoft
+DOMAIN-SUFFIX,api.cdp.microsoft.com
+DOMAIN-SUFFIX,cdn.office.net
+DOMAIN-SUFFIX,delivery.mp.microsoft.com
+DOMAIN-SUFFIX,msftconnecttest.com
+DOMAIN-SUFFIX,msftncsi.com
+DOMAIN-SUFFIX,officecdn.microsoft.com
+DOMAIN-SUFFIX,prod.do.dsp.mp.microsoft.com
+DOMAIN-SUFFIX,update.microsoft.com
+DOMAIN-SUFFIX,windowsupdate.com
+DOMAIN-SUFFIX,windowsupdate.microsoft.com
+DOMAIN,adl.windows.com
+DOMAIN,ctldl.windowsupdate.com
+DOMAIN,definitionupdates.microsoft.com
+DOMAIN,download.microsoft.com
+DOMAIN,emdl.ws.microsoft.com
+DOMAIN,ntservicepack.microsoft.com
+DOMAIN,officecdn.microsoft.com.edgesuite.net
+DOMAIN,time.windows.com
+DOMAIN,tsfe.trafficshaping.dsp.mp.microsoft.com
+DOMAIN,wd.microsoft.com
+DOMAIN,wdcp.microsoft.com
+DOMAIN,wdcpalt.microsoft.com
+DOMAIN,wustat.windows.com
